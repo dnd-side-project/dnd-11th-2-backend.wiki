@@ -1,9 +1,8 @@
 # 1. Git Commit Message Convention
 
-### <strong>1. Commit Tag 지정</strong>
-<ul>
-<li>Tag는 첫 번째 문자만 대문자로 (e.g. Feat)</li>
-</ul>
+### **1. Commit Tag 지정**
+
+- Tag는 첫 번째 문자만 대문자로 작성합니다. (e.g. `Feat`)
 
 Tag Name | Description
 -- | --
